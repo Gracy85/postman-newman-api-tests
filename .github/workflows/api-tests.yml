@@ -24,6 +24,5 @@ jobs:
 
       - name: Run Postman collection
         run: |
-          newman run SimpleGroceryStore.postman_collection.json \
-          -e GroceryStoreEnv.postman_environment.json \
-          -r cli,htmlextra
+          newman run "Simple Grocery Store API Tests.postman_collection.json" \
+          -e "GroceryStoreEnv.postman_environment.json"
